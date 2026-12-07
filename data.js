@@ -972,6 +972,9 @@ const BLOG_POSTS = [
   { slug:'blog-what-does-musk-smell-like', title:'What Does Musk Actually Smell Like?',
     excerpt:'Musk is in more ParfAI catalog fragrances than almost any other note, yet it never smells the same twice. A breakdown of clean, powdery, and skin-like musk with real examples.',
     date:'2026-11-16', category:'Notes & Education', perfumeIds:['kayali-musk-12','coco-mademoiselle','dior-homme-intense','wood-sage-sea-salt','aventus','baccarat-rouge'] },
+  { slug:'blog-sauvage-vs-armaf-club-de-nuit-man', title:'Dior Sauvage vs Armaf Club de Nuit Man: How Close Is the $29 Dupe?',
+    excerpt:"Dior Sauvage vs Armaf Club de Nuit Man, compared note for note. Does the $29 bottle get close to the world's best selling men's fragrance?",
+    date:'2026-12-07', category:'Dupes & Comparisons', perfumeIds:['sauvage','armaf-club-sauvage'] },
 ];
 
 /* ---------- helpers ---------- */
