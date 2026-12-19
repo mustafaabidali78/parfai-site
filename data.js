@@ -972,6 +972,9 @@ const BLOG_POSTS = [
   { slug:'blog-what-does-musk-smell-like', title:'What Does Musk Actually Smell Like?',
     excerpt:'Musk is in more ParfAI catalog fragrances than almost any other note, yet it never smells the same twice. A breakdown of clean, powdery, and skin-like musk with real examples.',
     date:'2026-11-16', category:'Notes & Education', perfumeIds:['kayali-musk-12','coco-mademoiselle','dior-homme-intense','wood-sage-sea-salt','aventus','baccarat-rouge'] },
+  { slug:'blog-perfume-gifts-under-100', title:'8 Perfume Gifts Under $100 That Feel Like a Real Splurge',
+    excerpt:'Eight real picks from the ParfAI catalog, all priced at $100 or under, chosen because they wear like something that cost a lot more.',
+    date:'2026-12-14', category:'Guides & Picks', perfumeIds:['english-pear-freesia','jpg-classique','kayali-vanilla-28','armani-code','tresor','prada-luna-rossa','burberry-her','montblanc-explorer'] },
 ];
 
 /* ---------- helpers ---------- */
