@@ -993,6 +993,9 @@ const BLOG_POSTS = [
   { slug:'blog-sauvage-vs-armaf-club-de-nuit-man', title:'Dior Sauvage vs Armaf Club de Nuit Man: How Close Is the $29 Dupe?',
     excerpt:"Dior Sauvage vs Armaf Club de Nuit Man, compared note for note. Does the $29 bottle get close to the world's best selling men's fragrance?",
     date:'2026-12-07', category:'Dupes & Comparisons', perfumeIds:['sauvage','armaf-club-sauvage'] },
+  { slug:'blog-new-fragrance-launches-november-2026', title:'New Fragrance Launches Worth Knowing About, November 2026',
+    excerpt:"A roundup of real fragrance launches from November 2026, from Giorgio Armani's I WILL to Orebella's alcohol-free Cashmere Milk, with notes, prices, and sources.",
+    date:'2026-12-21', category:'New Releases', perfumeIds:[] },
 ];
 
 /* ---------- helpers ---------- */
