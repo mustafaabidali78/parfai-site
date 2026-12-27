@@ -1,13 +1,13 @@
-# ParfAI analytics report — 2026-12-26
+# ParfAI analytics report — 2026-12-27
 
-_Generated automatically by [`.github/workflows/analytics-report.yml`](../../.github/workflows/analytics-report.yml) at 2026-12-26T11:58:56.667Z. Aggregate counts only — no names, emails, or message text are included (this repo is public). See [reports/analytics/README.md](./README.md) for what each number means and the current setup status._
+_Generated automatically by [`.github/workflows/analytics-report.yml`](../../.github/workflows/analytics-report.yml) at 2026-12-27T12:11:24.302Z. Aggregate counts only — no names, emails, or message text are included (this repo is public). See [reports/analytics/README.md](./README.md) for what each number means and the current setup status._
 
 ## Signups & logins
 
 | Metric | Last 24h | Last 7d | All-time |
 |---|---:|---:|---:|
-| New signups | 1 | 1 | 6 |
-| Login events | 2 | 2 | 15 |
+| New signups | 0 | 1 | 6 |
+| Login events | 0 | 2 | 15 |
 
 Unique users who logged in, last 7 days: **1**
 
