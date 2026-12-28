@@ -996,6 +996,9 @@ const BLOG_POSTS = [
   { slug:'blog-new-fragrance-launches-november-2026', title:'New Fragrance Launches Worth Knowing About, November 2026',
     excerpt:"A roundup of real fragrance launches from November 2026, from Giorgio Armani's I WILL to Orebella's alcohol-free Cashmere Milk, with notes, prices, and sources.",
     date:'2026-12-21', category:'New Releases', perfumeIds:[] },
+  { slug:'blog-how-to-make-perfume-last-longer', title:'How to Make Your Perfume Actually Last Longer',
+    excerpt:"Longevity is not just EDT versus EDP. We check what the ParfAI catalog's own longevity and sillage ratings actually track, and what you can control yourself.",
+    date:'2026-12-28', category:'Notes & Education', perfumeIds:['nishane-hacivat','nishane-ani','roja-danger','montale-black-aoud','ajmal-amber-wood','oud-for-greatness','kayali-musk-12','cool-water','ck-one','eau-dissey-pour-homme'] },
 ];
 
 /* ---------- helpers ---------- */
