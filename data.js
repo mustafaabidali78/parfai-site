@@ -999,6 +999,9 @@ const BLOG_POSTS = [
   { slug:'blog-how-to-make-perfume-last-longer', title:'How to Make Your Perfume Actually Last Longer',
     excerpt:"Longevity is not just EDT versus EDP. We check what the ParfAI catalog's own longevity and sillage ratings actually track, and what you can control yourself.",
     date:'2026-12-28', category:'Notes & Education', perfumeIds:['nishane-hacivat','nishane-ani','roja-danger','montale-black-aoud','ajmal-amber-wood','oud-for-greatness','kayali-musk-12','cool-water','ck-one','eau-dissey-pour-homme'] },
+  { slug:'blog-fragrance-news-roundup-december-2026', title:'Fragrance News Roundup: December 2026',
+    excerpt:"What's actually happening in fragrance this December: Puig's $1.3 billion deal for Parfums de Marly and Initio, a combined cartel fine of more than €570 million for three of the industry's biggest suppliers, and what top noses expect from 2027.",
+    date:'2027-01-02', category:'Fragrance News', perfumeIds:[] },
 ];
 
 /* ---------- helpers ---------- */
